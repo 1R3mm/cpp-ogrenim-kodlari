@@ -1,0 +1,25 @@
+#include <iostream>
+
+int main()
+
+{
+    using namespace std;
+    int number1;
+    cout << "Bir sayı giriniz.";
+    cin >> number1;
+    int number2;
+    cout << "İkinci bir sayı giriniz.";
+    cin >> number2;
+    if (number1 < number2)
+    {
+        cout << "Girdiğiniz ikinci sayı birinci sayıdan büyüktür.";
+    }
+    else if (number1 == number2)
+    {
+        cout << "Girdiğiniz sayılar birbirine eşittir.";
+    }
+    else
+    {
+        cout << "Girdiğiniz ikinci sayı birinci sayıdan küçüktür.";
+    }
+}
