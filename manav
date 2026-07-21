@@ -1,0 +1,40 @@
+#include <iostream>
+using namespace std;
+
+
+
+int main()
+
+{
+	int secim, kilo, fiyat, sonuc;
+	int patates = 40, domates = 50, kereviz = 800;
+	cout << "sebzeler";
+	cout << "1 kg domates 50" << endl;
+	cout << "1 kg patates 40" << endl;
+	cout << "1 kg kereviz 800" << endl;
+	cout << "Sebze seçiniz." << endl;
+	cin >> secim;
+	if (secim == 1)
+	{
+		cout << "kaç kilo alacanız?" << endl;
+		cin >> kilo;
+		sonuc = kilo * patates;
+		cout << "borcunuz: " << sonuc;
+	}
+	else if(secim == 2)
+	{
+		cout << "kaç kilo alacanız?" << endl;
+		cin >> kilo;
+		sonuc = kilo * domates;
+		cout << "borcunuz: " << sonuc;
+	}
+	else
+	{
+		cout << "kaç kilo alacanız?" << endl;
+		cin >> kilo;
+		sonuc = kilo * kereviz;
+		cout << "borcunuz: " << sonuc;
+	}
+	return 0;
+
+}
