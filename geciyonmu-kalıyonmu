@@ -1,0 +1,43 @@
+#include <iostream>
+using namespace std;
+
+
+
+int main()
+
+{
+   
+    int main();
+    int not1;
+    cout << "Notunuzu giriniz.";
+    cin >> not1;
+    if (not1 < 0 || not1 > 100)
+    {
+        cout << "Geçersiz not girdiniz.";
+    }
+    else if (not1 >= 90)
+    {
+        cout << "AA";
+    }
+    else if (not1 >= 80)
+        {
+            cout << "BA";
+        }
+    else if (not1 >= 70)
+    {
+        cout << "BB";
+    }
+    else if (not1 >= 60)
+    {
+        cout << "CC";
+    }
+    else if (not1 >= 50)
+    {
+        cout << "DD";
+    }
+    else
+    {
+        cout << "Kaldınız.";
+    }
+    return 0;
+}
