@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+
+int main()
+
+{
+	int sayi;
+	cout << "Bir sayı giriniz.";
+	cin >> sayi;
+	do
+	{
+		cout << "Bir sayı giriniz." << endl;
+		cin >> sayi;
+	}
+	while (sayi != 0);
+	
+	cout << "Program sonlandı.";
+	return 0;
+}
