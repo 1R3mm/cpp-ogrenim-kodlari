@@ -1,0 +1,19 @@
+#include <iostream>
+
+int main()
+
+{
+    using namespace std;
+    int number;
+    cout << "Bir sayı giriniz.";
+    cin >> number;
+    if (number % 2 == 0)
+    {
+        cout << "Girdiğiniz sayı çifttir.";
+    }
+    else
+    {
+        cout << "Girdiğiniz sayı tektir.";
+    }
+    return 0;
+}
